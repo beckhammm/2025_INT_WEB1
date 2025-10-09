@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportZone - Artigos Esportivos</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SportZone</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="menu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipe">Equipe</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CARROSSEL -->
+  <section id="home" class="pt-5">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/BannerCorrida3.png" class="d-block w-100 h-100" alt="Loja esportiva">
+        </div>
+        <div class="carousel-item">
+          <img src="img/BannerLuta3.jpg" class="d-block w-100 h-100" alt="Produtos esportivos">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SEÇÃO SOBRE -->
+  <section id="sobre" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">Sobre a SportZone</h2>
+          <p>Na <strong>SportZone</strong>, acreditamos que o esporte é para todos. Oferecemos artigos esportivos de qualidade para atletas, amadores e apaixonados por um estilo de vida saudável. Nosso objetivo é inspirar movimento, superação e bem-estar!</p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="/img/generated-image-21f4c7ad-6afd-4555-b800-1fecda87ab00.png" class="img-fluid rounded shadow" alt="Sobre a loja">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO PRODUTOS -->
+  <section id="produtos" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Nossos Produtos</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow">
+            <img src="img/TenisDeCorrida.avif" class="card-img-top" alt="Tênis esportivo">
+            <div class="card-body">
+              <h5 class="card-title">Tênis de Corrida</h5>
+              <p class="card-text">Conforto e leveza para o seu treino diário.</p>
+              <a href="#" class="btn btn-dark"><i class="bi bi-cart"></i> Comprar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow">
+            <img src="img/Roupa2.png" class="card-img-top" alt="Roupas esportivas">
+            <div class="card-body">
+              <h5 class="card-title">Roupas Esportivas</h5>
+              <p class="card-text">Estilo, performance e conforto em cada movimento.</p>
+              <a href="#" class="btn btn-dark"><i class="bi bi-cart"></i> Comprar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow">
+            <img src="img/mx.webp" class="card-img-top" alt="Acessórios esportivos">
+            <div class="card-body">
+              <h5 class="card-title">Acessórios</h5>
+              <p class="card-text">Tudo o que você precisa para turbinar seu treino.</p>
+              <a href="#" class="btn btn-dark"><i class="bi bi-cart"></i> Comprar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO EQUIPE -->
+  <section id="equipe" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Nossa Equipe</h2>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 shadow">
+            <img src="img/p1.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width:150px;" alt="Membro 1">
+            <div class="card-body">
+              <h5 class="card-title">Alan</h5>
+              <p class="card-text">Gerente de Vendas</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 shadow">
+            <img src="img/p2.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width:150px;" alt="Membro 2">
+            <div class="card-body">
+              <h5 class="card-title">Yuri</h5>
+              <p class="card-text">Especialista em Produtos</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 shadow">
+            <img src="img/p3.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width:150px;" alt="Membro 3">
+            <div class="card-body">
+              <h5 class="card-title">Brown Junior</h5>
+              <p class="card-text">Atendimento ao Cliente</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DEPOIMENTOS -->
+  <section id="depoimentos" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Depoimentos</h2>
+      <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <blockquote class="blockquote">
+              <p class="mb-4">“Produtos incríveis e atendimento excelente!”</p>
+              <footer class="blockquote-footer">João Pereira</footer>
+            </blockquote>
+          </div>
+          <div class="carousel-item">
+            <blockquote class="blockquote">
+              <p class="mb-4">“Comprei meu primeiro tênis aqui e amei a qualidade!”</p>
+              <footer class="blockquote-footer">Larissa Gomes</footer>
+            </blockquote>
+          </div>
+          <div class="carousel-item">
+            <blockquote class="blockquote">
+              <p class="mb-4">“Entrega rápida e ótimos preços. Recomendo muito!”</p>
+              <footer class="blockquote-footer">Pedro Santos</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <!-- modify this form HTML and place wherever you want your form -->
+<form action="https://formspree.io/f/xgvnyzvp" method="POST" class="justify-content-center">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">Não compartilhamos seus dados.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputDepoimento1" class="form-label">Depoimento</label>
+    <input type="password" class="form-control" id="exampleInputDepoimento1">
+  </div>
+  <button type="submit" class="btn btn-primary mb-5">Submit</button>
+</form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contato" class="bg-dark text-light py-4">
+    <div class="container text-center">
+      <p class="mb-2">Siga-nos nas redes sociais</p>
+      <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-light me-3"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+      <p class="mt-3 mb-0">© 2025 SportZone - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
