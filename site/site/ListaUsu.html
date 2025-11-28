@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Usuários - StreamHub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background-image: url('tbr-streamings-1536x864.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #e9edf0;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.60);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .navbar-dark {
+            background-color: rgba(20,20,22,0.85) !important;
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar {
+            position: relative;
+            z-index: 10;
+        }
+
+        .home-card {
+            background-color: rgba(20,20,22,0.75);
+            backdrop-filter: blur(6px);
+            border-radius: 12px;
+            padding: 35px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-top: 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .table-dark {
+            background-color: rgba(35,35,38,0.85) !important;
+        }
+
+        .table-dark thead {
+            background-color: rgba(50,50,55,0.9) !important;
+        }
+
+        .btn-outline-light:hover {
+            background: #fff;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm px-3">
+        <a class="navbar-brand fw-bold" href="Main.html">StreamHub</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-3">
+                <li class="nav-item"><a class="nav-link" href="Main.html">Home</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Cadastros</a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="CadastroUsu.html">Usuários</a></li>
+                        <li><a class="dropdown-item" href="CadastroProdu.html">Planos</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Listas</a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="ListaUsu.html">Usuários</a></li>
+                        <li><a class="dropdown-item" href="ListaProdu.html">Serviços</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-danger" href="login.html">Sair</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+<div class="container home-card">
+    <h1 class="mb-4">Lista de Usuários</h1>
+
+    <table class="table table-dark table-hover table-striped rounded overflow-hidden">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Plano</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Marcos Silva</td>
+                <td>marcos.silva@example.com</td>
+                <td>Premium</td>
+                <td><span class="badge bg-success">Ativo</span></td>
+                <td>
+                    <button class="btn btn-sm btn-outline-light">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Ana Souza</td>
+                <td>ana.souza@example.com</td>
+                <td>Basic</td>
+                <td><span class="badge bg-warning text-dark">Pendente</span></td>
+                <td>
+                    <button class="btn btn-sm btn-outline-light">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>João Ribeiro</td>
+                <td>joao.ribeiro@example.com</td>
+                <td>Standart</td>
+                <td><span class="badge bg-success">Ativo</span></td>
+                <td>
+                    <button class="btn btn-sm btn-outline-light">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

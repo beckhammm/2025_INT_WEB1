@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        html, body { height: 100%; }
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            height: 100vh;
+            margin: 0;
+            background-image: url('tbr-streamings-1536x864.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #e9edf0;
+            overflow: hidden; 
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.55);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .login-card {
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+            background-color: rgba(20, 20, 22, 0.76);
+            color: #eef2f5;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            margin: 0; 
+            position: relative;
+            z-index: 1;
+        }
+        .login-img {
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px 0 0 10px;
+
+            filter: brightness(1.05) contrast(1.15) saturate(1.25);
+            transition: filter 0.25s ease;
+        }
+        .form-label { color: #e6e9ec; }
+        .form-control {
+            background-color: rgba(255,255,255,0.03);
+            color: #ffffff;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        .form-control::placeholder { color: rgba(255,255,255,0.6); }
+        .btn-primary {
+            background-color: #2563eb;
+            border-color: #2563eb;
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background-color: #1e4ed8;
+            border-color: #1e4ed8;
+        }
+        @media (max-width: 767px) {
+            body {
+                align-items: flex-start;
+                padding-top: 20px;
+                overflow: auto;
+            }
+            .login-card { margin: 20px; }
+            .login-img { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card shadow login-card">
+        <div class="row g-0">
+
+            <div class="col-md-5">
+                <img src="Streaming-1.jpg"
+                     class="img-fluid login-img" alt="imagem">
+            </div>
+
+            <div class="col-md-7 p-4">
+                <h3 class="mb-4">Login</h3>
+
+                <form action="Main.html" method="get">
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Digite seu email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Senha</label>
+                        <input type="password" class="form-control" placeholder="Digite sua senha">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary px-4">Entrar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
